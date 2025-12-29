@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>validation system</title>
+    <link rel="stylesheet" href="validation.css">
+
+    
+</head>
+<body>
+ 
+  <form class="container">
+    <label>Name</label>
+    <input type="text" id="name"class="flex" placeholder="Enter your name"   required>
+     <label>Phone</label>
+    <input type="tel" id="phone" placeholder="Enter phone number" pattern = "[0-9]{10}" required>
+    <span class="error" id="phoneError"></span>
+     <label>Email</label>
+     <input type="email" id="email"placeholder="Enter your Email" required>
+     <label>password</label>
+     <input type="password"id="password" placeholder="Enter your password"minlength="8" required>
+     <span class="error" id="passwordError"></span>
+    <p>Select Gender:</p>
+    <label><input type="radio" name="gender" value="male" required>Male</label>
+    <label><input type="radio"name="gender" value="female" >Female</label>
+    <br>
+        <button type="submit">submit</button>
+  </form>
+
+    <script src="validation.js"></script>
+</body>
+</html>
